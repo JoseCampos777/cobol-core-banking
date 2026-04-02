@@ -15,7 +15,7 @@ fi
 
 # STEP 30: COMPILACION DEL MOTOR COBOL
 echo "STEP 30: COMPILANDO MOTOR COBOL (MODO FREE)..."
-cobc -x -free -o intereses intereses.cob
+docker exec -it gnucobol cobc -x -free -o intereses intereses.cob
 
 if [ $? -ne 0 ]; then
     echo "ERROR: LA COMPILACION TRONO. REVISAR CODIGO."
@@ -25,7 +25,7 @@ fi
 # STEP 40: EJECUCION DEL PROCESO BATCH
 echo "STEP 40: DISPARANDO PROCESO DIARIO..."
 echo "------------------------------------------------------------"
-./intereses
+docker exec -it gnucobol ./intereses
 echo "------------------------------------------------------------"
 
 # STEP 50: FINALIZACION
