@@ -2,13 +2,12 @@
 
 Este repositorio contiene la arquitectura de procesamiento core, integrando sistemas Legacy con orquestación moderna mediante Docker.
 
----
-
 ## Estructura del Proyecto / Project Structure
 
 A continuación se detallan los activos críticos alojados en la carpeta `cobol_data`, los cuales forman parte del flujo de procesamiento bancario:
 
 | Archivo / File | Descripción (Español) | Description (English) |
+| :--- | :--- | :--- |
 | **intereses.cob** | Código fuente en COBOL del motor de cálculo de intereses. | COBOL source code for the interest calculation engine. |
 | **cuentas.dat** | Archivo maestro de datos con saldos y cuentas posicionales. | Master data file containing balances and positional accounts. |
 | **run_banco.sh** | Orquestador (JCL) que compila y ejecuta procesos vía Docker. | Orchestrator (JCL) for compiling and running processes via Docker. |
