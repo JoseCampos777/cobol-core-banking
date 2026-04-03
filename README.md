@@ -26,13 +26,17 @@ Para garantizar la integridad del sistema y la portabilidad del motor GnuCOBOL, 
    # Ejecutar proceso batch
    docker exec -it gnucobol ./intereses
    
-Contact / Contacto
-If you are interested in consulting regarding Legacy Systems modernization, Docker architecture, or Oracle database integrations:
-Si estás interesado en consultoría sobre modernización de sistemas Legacy, arquitectura Docker o integraciones Oracle:
+---
 
-Email: josep77sv@gmail.com
+## Contact / Contacto
 
-Location: El Salvador 🇸🇻 (Available for remote projects) 
+**If you are interested in consulting regarding Legacy Systems modernization, Docker architecture, or Oracle database integrations:**
+*Si estás interesado en consultoría sobre modernización de sistemas Legacy, arquitectura Docker o integraciones Oracle:*
 
-"Transforming the code of the past with the infrastructure of the future."
-"Transformando el código del pasado con la infraestructura del futuro."
+* **Email:** [josep77sv@gmail.com](mailto:josep77sv@gmail.com)
+* **Location:** **El Salvador 🇸🇻** (Available for remote projects)
+
+---
+
+> *"Transforming the code of the past with the infrastructure of the future."*
+> *"Transformando el código del pasado con la infraestructura del futuro."*
