@@ -41,7 +41,8 @@ except Exception as e:
 
 # 4. PROCESAMIENTO ETL (Extract, Transform, Load)
 # Origen: Dataset posicional de mainframe COBOL
-archivo = r'C:\Nvo Netbeans\COBOL-Financial-Engine\cuentas.dat'
+base_path = os.path.dirname(__file__)
+archivo = os.path.join(base_path, 'cuentas.dat')
 print("--- INICIANDO PROTOCOLO DE MIGRACIÓN DE ALTA DISPONIBILIDAD ---")
 
 contador = 0

@@ -1,6 +1,8 @@
-# Financial Engine & Legacy Integration Bunker
+# Financial Engine & Legacy Integration
 
 Este repositorio contiene la arquitectura de procesamiento core, integrando sistemas Legacy con orquestación moderna mediante Docker.
+
+![Flujo de Integración](flujo_arquitectura.jpg)
 
 ## Estructura del Proyecto / Project Structure
 
